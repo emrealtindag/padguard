@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PadGuard — Industrial Drone Delivery Safety &amp; Assurance SDK</title>
+  <meta name="description" content="Autonomous delivery, landing-area safety checks, and mission records for industrial drone teams." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand" style="color: var(--cyan);">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan);">
+          <rect x="3" y="3" width="18" height="18" rx="3" />
+          <path d="M8 12h8M12 8v8" />
+          <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none" />
+        </svg>
+        <span>PadGuard</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#demo">Demo</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#team">Team</a>
+      </nav>
+      <a href="mailto:202503001025@dogus.edu.tr?subject=PadGuard%20Technical%20Brief" class="btn btn-sm btn-outline">
+        Technical Brief
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="demo">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Autonomous Delivery &amp; Precision Landing for the Factory Floor.</h1>
+          <p class="lead">
+            PadGuard is software for autonomous drone deliveries inside factories. It checks landing areas, flags unreliable sensor data, and keeps a record of each mission. It is designed for deliveries such as urgent spare parts and quality-control samples.
+          </p>
+          <div class="hero-actions">
+            <a href="#architecture" class="btn btn-primary">How It Works</a>
+            <a href="#team" class="btn btn-secondary">Meet the Team</a>
+          </div>
+          <p class="hero-note mono">
+            Simulation prototype for commercial drone integrators and factory safety teams.
+          </p>
+        </div>
+        <div class="video-frame hero-video-frame" id="video-container">
+          <video controls playsinline preload="metadata" aria-label="PadGuard Gazebo simulation demo">
+            <source src="media/iha.mp4" type="video/mp4">
+            Your browser cannot play this MP4 video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities Strip -->
+    <section class="proof-strip">
+      <div class="container grid-4">
+        <div class="stat-card">
+          <div class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 8px;">AUTONOMOUS FLIGHT</div>
+          <div class="stat-label" style="font-size: 17px; font-weight: 700; margin-bottom: 8px;">Autonomous Route Following</div>
+          <div class="stat-sub">Follows planned routes between delivery points and completes the mission without continuous manual piloting.</div>
+        </div>
+        <div class="stat-card">
+          <div class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 8px;">PRECISION LANDING</div>
+          <div class="stat-label" style="font-size: 17px; font-weight: 700; margin-bottom: 8px;">Visual Landing &amp; Pad Checks</div>
+          <div class="stat-sub">Uses camera and distance-sensor data to locate landing pads and detect people or vehicles in the landing area.</div>
+        </div>
+        <div class="stat-card">
+          <div class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 8px;">FACTORY DELIVERY</div>
+          <div class="stat-label" style="font-size: 17px; font-weight: 700; margin-bottom: 8px;">Spare Parts &amp; Sample Delivery</div>
+          <div class="stat-sub">Designed to move urgent spare parts and quality-control samples between workshops, laboratories, warehouses, and production areas.</div>
+        </div>
+        <div class="stat-card">
+          <div class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 8px;">MISSION RECORDS</div>
+          <div class="stat-label" style="font-size: 17px; font-weight: 700; margin-bottom: 8px;">A Record of Every Mission</div>
+          <div class="stat-sub">Saves mission events, landing-area checks, and delivery status in a record that can be checked for changes after export.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Architecture -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow mono" style="font-weight: 700; color: var(--muted);">SYSTEM ARCHITECTURE</span>
+          <h2 style="font-weight: 700;">Autonomous, Safety-Checked Payload Delivery</h2>
+          <p class="section-desc">
+            From initial site scanning to final touchdown, each mission follows four clear stages.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <div class="mini-card">
+            <span class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em;">STEP 1 · SITE SURVEY</span>
+            <h4 style="font-size: 17px; font-weight: 700; margin: 8px 0;">Map the Delivery Area</h4>
+            <p>Scans the site, identifies fixed obstacles such as poles and towers, and locates designated delivery pads.</p>
+          </div>
+
+          <div class="mini-card">
+            <span class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em;">STEP 2 · ROUTE PLANNING</span>
+            <h4 style="font-size: 17px; font-weight: 700; margin: 8px 0;">Plan the Flight Path</h4>
+            <p>Uses the site map to plan a route to the selected delivery point.</p>
+          </div>
+
+          <div class="mini-card">
+            <span class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em;">STEP 3 · DELIVERY</span>
+            <h4 style="font-size: 17px; font-weight: 700; margin: 8px 0;">Check the Area &amp; Complete Delivery</h4>
+            <p>Checks the delivery area before proceeding. If the pad is clear, the drone completes the delivery. If it is occupied, the system waits up to 20 seconds before moving to the next delivery point.</p>
+          </div>
+
+          <div class="mini-card">
+            <span class="mono muted" style="font-size: 11px; font-weight: 700; letter-spacing: 0.04em;">STEP 4 · RETURN</span>
+            <h4 style="font-size: 17px; font-weight: 700; margin: 8px 0;">Return &amp; Precision Landing</h4>
+            <p>Once the delivery run is complete, the drone returns to its designated safe zone and performs a precision landing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow mono" style="font-weight: 700; color: var(--muted);">FOUNDING TEAM</span>
+          <h2 style="font-weight: 700;">Software Autonomy Meets Mechatronics Execution</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="team-card">
+            <div class="team-top">
+              <div class="avatar mono">EA</div>
+              <div>
+                <h3 style="font-weight: 700;">Emre Altındağ</h3>
+                <div class="mono muted role" style="font-weight: 600;">Co-Founder • Autonomy, Computer Vision &amp; SDK</div>
+              </div>
+            </div>
+            <p>
+              Computer Engineering at Doğuş University. Builds visual perception, state estimation, and UAV autonomy stacks in Python and C++. Leads PadGuard's SDK architecture, simulation pipeline, and audit engine.
+            </p>
+            <div class="team-links mono">
+              <a href="https://github.com/emrealtindag" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/emrealtindag1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-top">
+              <div class="avatar mono">BA</div>
+              <div>
+                <h3 style="font-weight: 700;">Birhan Aydoğdu</h3>
+                <div class="mono muted role" style="font-weight: 600;">Co-Founder • Mechanical Design &amp; Integration</div>
+              </div>
+            </div>
+            <p>
+              Mechatronics Engineering at Manisa Celal Bayar University. Leads mechanical architecture, vibration-damped retrofit sensor pod design, industrial landing pad engineering, and physical drone integration.
+            </p>
+            <div class="team-links mono">
+              <a href="https://www.linkedin.com/in/birhanaydo%C4%9Fdu/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="brand-foot">PadGuard</strong>
+        <p class="muted foot-sub">Civil Autonomy Industrial Drone Delivery Safety</p>
+      </div>
+      <div class="foot-links mono">
+        <a href="mailto:202503001025@dogus.edu.tr">Contact</a>
+        <a href="https://github.com/emrealtindag" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
